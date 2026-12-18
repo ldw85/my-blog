@@ -2,7 +2,7 @@
 publishDate: 2026-12-18
 title: "Genspark AI Workspace 6.0: The AI Workspace That Finally Remembers You"
 excerpt: "Still re-explaining yourself to every AI chat? Genspark's SecondBrain imports your email, meetings, docs and apps into one searchable context, then runs agents on top of it. Here's how it compares."
-image: "~/assets/images/genspark/coverimage.png"
+image: "~/assets/images/genspark/coverimage-169.png"
 category: "AI Tools"
 tags: ["AI", "AI Tools", "Genspark", "AI Agent", "Productivity", "Automation", "Workspace", "2026"]
 author: "TechReviews"
@@ -218,6 +218,7 @@ table.gs-tbl td.gs-src{font-size:11.5px;color:#7b8b9a;line-height:1.5}
 <p>But compiling what already exists is only part of the story. A huge amount of real work still happens in conversations, inside meetings, discussions, and rooms where decisions are made live.</p>
 <p>That is why we built <b>SecondBrain Note</b>. It is the ears of your SecondBrain, a card-thin AI voice recorder designed to capture what happens in the room, so every meeting can turn into notes and flow straight into your SecondBrain.</p>
 <p style="font-size:14px;color:#5b6b7a;margin:0 0 4px">The docs are explicit on two points: SecondBrain Note is a <strong>separate product</strong>, and recordings made on the device land in the Meeting Notes tab of Project History — the same place software-side AI Meeting Notes goes. You also <strong>don't need the device</strong> to use SecondBrain, because AI Meeting Notes captures meetings on its own.</p>
+<img src="/images/genspark/secondbrain-memory-layer.png" alt="A SecondBrain map linking people, projects, emails, notes, decisions, meeting notes, and company records into one connected context" width="800" height="496" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;margin:16px 0 8px" />
 <img src="/images/genspark/secondbrain-note-recorder.png" alt="The SecondBrain Note card-thin AI voice recorder, built to capture in-room conversations and feed them into SecondBrain" width="1024" height="576" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;margin:16px 0 8px" />
 <div class="gs-video">
   <iframe src="https://www.youtube.com/embed/Ty4ybR233l4" title="Meet SecondBrain, your own memory system (Genspark official video)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -299,6 +300,7 @@ table.gs-tbl td.gs-src{font-size:11.5px;color:#7b8b9a;line-height:1.5}
 </ul>
 <p>The official docs get more specific: agents have a name and a job description, and you create them <strong>once</strong> — they read what your team has already discussed, remember what they learn, pick up tasks, and answer when you @mention them. Tasks carry a status, exactly one assignee, and their own conversation thread.</p>
 <p>Cloud agents also get a <strong>dedicated email address</strong> (<code>{name}@genspark.email</code>, with mail from strangers held for your review), <strong>voice calls</strong>, and up to 20 scheduled jobs apiece (20 per agent, 200 per creator). You can also run an agent from Claude Code, Codex, Cursor, or OpenCode on your own machine — it joins the same group chats either way.</p>
+<img src="/images/genspark/genteam-hire-ai-teammate.png" alt="The GenTeam agent gallery, where you hire an AI teammate from a library of role templates such as Coordinator, Marketing, Supply Chain, Designer, Developer, and Sales" width="1169" height="661" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;margin:16px 0 8px" />
 <img src="/images/genspark/genteam-workspace.png" alt="The GenTeam workspace, where people and AI agents collaborate in the same group chat" width="1173" height="662" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;margin:16px 0 8px" />
 <div class="gs-video">
   <iframe src="https://www.youtube.com/embed/ZxnU4nMoxwI" title="Meet GenTeam — where your team and AI agents work side by side (Genspark official video)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
