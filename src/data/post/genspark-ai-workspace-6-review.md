@@ -7,6 +7,15 @@ category: "AI Tools"
 tags: ["AI", "AI Tools", "Genspark", "AI Agent", "Productivity", "Automation", "Workspace", "2026"]
 author: "TechReviews"
 draft: false
+metadata:
+  openGraph:
+    type: "article"
+    images:
+      - url: "~/assets/images/genspark/coverimage-og.jpg"
+        width: 1200
+        height: 628
+  twitter:
+    cardType: "summary_large_image"
 ---
 
 <style>
