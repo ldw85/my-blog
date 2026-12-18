@@ -7,6 +7,11 @@ import Layout from '~/layouts/PageLayout.astro';
 import SinglePost from '~/components/blog/SinglePost.astro';
 import ToBlogLink from '~/components/blog/ToBlogLink.astro';
 
+// 博客文章页的联盟 CTA 点击转化。
+// 选择器 a.gs-btn 是 Genspark 营销落地页的专有 class —— 其他文章不包含这个 class，
+// 所以本组件在其他文章页上不会误绑任何链接（绑定后也只是找不到匹配元素）。
+import AffiliateClick from '~/components/AffiliateClick.astro';
+
 import { getCanonical, getPermalink } from '~/utils/permalinks';
 import { getStaticPathsBlogPost, blogPostRobots } from '~/utils/blog';
 import { findImage } from '~/utils/images';
@@ -51,4 +56,5 @@ const metadata = merge(
   </SinglePost>
   <ToBlogLink />
   <RelatedPosts post={post} />
+  <AffiliateClick selectors={['a.gs-btn']} />
 </Layout>
