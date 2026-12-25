@@ -221,214 +221,214 @@ metadata:
 
 <div class="disclosure"><strong>Affiliate disclosure:</strong> We may earn a commission if you visit Genspark through links on this page. This does not change the price you pay.</div>
 
-  <div class="nav-wrap">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Genspark overview home"><span class="brand-mark" aria-hidden="true">✦</span><span>AI Workspace Guide</span></a>
-      <div class="nav-links">
-        <a href="#workspace">Workspace</a>
-        <a href="#features">Features</a>
-        <a href="#plans">Plans</a>
-        <a href="#faq">FAQ</a>
-      </div>
-      <a class="button small" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark <span class="arrow" aria-hidden="true">↗</span></a>
-    </nav>
-  </div>
+<div class="nav-wrap">
+<nav class="nav shell" aria-label="Main navigation">
+<a class="brand" href="#top" aria-label="Genspark overview home"><span class="brand-mark" aria-hidden="true">✦</span><span>AI Workspace Guide</span></a>
+<div class="nav-links">
+<a href="#workspace">Workspace</a>
+<a href="#features">Features</a>
+<a href="#plans">Plans</a>
+<a href="#faq">FAQ</a>
+</div>
+<a class="button small" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark <span class="arrow" aria-hidden="true">↗</span></a>
+</nav>
+</div>
 
-  <main id="top">
-    <header class="hero">
-      <div class="shell hero-grid">
-        <div>
-          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Independent product overview · Genspark 6.0</div>
-          <h1>One AI workspace for <span class="gradient-text">research, creation</span> and getting work done.</h1>
-          <p class="hero-copy">Genspark AI Workspace brings agents, persistent context, office tools, design and content creation into one place—so you can move from a prompt to a more complete piece of work without juggling a separate tool for every task.</p>
-          <div class="hero-actions">
-            <a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark AI <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="button secondary" href="#plans">Compare plans</a>
-          </div>
-          <div class="micro-note">For people exploring Genspark AI, Workspace 6.0, Super Agent, AI Slides and the Plus plan.</div>
-        </div>
-        <div class="hero-visual">
-          <img src="https://cdn1.genspark.ai/user-upload-image/admin/content/blog/images/blog-genspark-ai-workspace-6-coverimage.png?t=1784607845" alt="Genspark AI Workspace 6.0 announcement artwork" width="1000" height="300" fetchpriority="high" decoding="async">
-          <div class="visual-label"><strong>Genspark AI Workspace 6.0</strong><span>Official product announcement visual</span></div>
-        </div>
-      </div>
-    </header>
+<main id="top">
+<header class="hero">
+<div class="shell hero-grid">
+<div>
+<div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Independent product overview · Genspark 6.0</div>
+<h1>One AI workspace for <span class="gradient-text">research, creation</span> and getting work done.</h1>
+<p class="hero-copy">Genspark AI Workspace brings agents, persistent context, office tools, design and content creation into one place—so you can move from a prompt to a more complete piece of work without juggling a separate tool for every task.</p>
+<div class="hero-actions">
+<a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark AI <span class="arrow" aria-hidden="true">→</span></a>
+<a class="button secondary" href="#plans">Compare plans</a>
+</div>
+<div class="micro-note">For people exploring Genspark AI, Workspace 6.0, Super Agent, AI Slides and the Plus plan.</div>
+</div>
+<div class="hero-visual">
+<img src="https://cdn1.genspark.ai/user-upload-image/admin/content/blog/images/blog-genspark-ai-workspace-6-coverimage.png?t=1784607845" alt="Genspark AI Workspace 6.0 announcement artwork" width="1000" height="300" fetchpriority="high" decoding="async">
+<div class="visual-label"><strong>Genspark AI Workspace 6.0</strong><span>Official product announcement visual</span></div>
+</div>
+</div>
+</header>
 
-    <section class="section white" id="workspace">
-      <div class="shell">
-        <div class="section-head">
-          <div class="kicker">How the workspace fits together</div>
-          <h2>More than an AI chat window</h2>
-          <p>Genspark describes Workspace 6.0 as four connected layers: memory, an intelligence engine, task-focused suites, and collaboration between people and agents.</p>
-          <div class="pill-row" aria-label="Genspark feature areas">
-            <span class="pill">SecondBrain</span><span class="pill">Super Agent</span><span class="pill">Build Suite</span><span class="pill">Office Suite</span><span class="pill">Content Suite</span><span class="pill">GenTeam</span>
-          </div>
-        </div>
-        <figure class="architecture">
-          <img src="https://cdn1.genspark.ai/user-upload-image/admin/content/blog/images/blog-genspark-ai-workspace-6-genspark-6-architecture.png" alt="Genspark 6.0 architecture showing GenTeam, Build Suite, Office Suite, Content Suite, Super Agent and SecondBrain" width="1000" height="600" loading="lazy" decoding="async">
-          <figcaption class="architecture-caption"><strong>The four-layer Workspace 6.0 structure</strong><span>Diagram from Genspark's product announcement.</span></figcaption>
-        </figure>
-        <div class="feature-grid" id="features">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">◈</div>
-            <div><h3>SecondBrain: persistent context</h3><p>Genspark says SecondBrain can bring together context from emails, meetings, chats, documents, apps and Genspark projects. The goal is to give an agent useful background instead of asking you to repeat it each time.</p><span class="feature-tag">Memory layer</span></div>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">✧</div>
-            <div><h3>Super Agent: task orchestration</h3><p>Super Agent sits above the workspace tools and can draw on the context available to it. It is designed to help carry work across research, planning and execution steps.</p><span class="feature-tag">Intelligence engine</span></div>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">▦</div>
-            <div><h3>Office, Build and Content Suites</h3><p>Work with AI Slides, Sheets, Docs and GenMail; create with Design, Code and AgentBase; or use Chat, Image, Video and Music tools from the same workspace.</p><span class="feature-tag">Creation tools</span></div>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">◎</div>
-            <div><h3>GenTeam: people and agents</h3><p>GenTeam is the collaboration layer. Genspark describes shared chats where people and agents work together, with options to deploy agents or build custom ones.</p><span class="feature-tag">Collaboration layer</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="section white" id="workspace">
+<div class="shell">
+<div class="section-head">
+<div class="kicker">How the workspace fits together</div>
+<h2>More than an AI chat window</h2>
+<p>Genspark describes Workspace 6.0 as four connected layers: memory, an intelligence engine, task-focused suites, and collaboration between people and agents.</p>
+<div class="pill-row" aria-label="Genspark feature areas">
+<span class="pill">SecondBrain</span><span class="pill">Super Agent</span><span class="pill">Build Suite</span><span class="pill">Office Suite</span><span class="pill">Content Suite</span><span class="pill">GenTeam</span>
+</div>
+</div>
+<figure class="architecture">
+<img src="https://cdn1.genspark.ai/user-upload-image/admin/content/blog/images/blog-genspark-ai-workspace-6-genspark-6-architecture.png" alt="Genspark 6.0 architecture showing GenTeam, Build Suite, Office Suite, Content Suite, Super Agent and SecondBrain" width="1000" height="600" loading="lazy" decoding="async">
+<figcaption class="architecture-caption"><strong>The four-layer Workspace 6.0 structure</strong><span>Diagram from Genspark's product announcement.</span></figcaption>
+</figure>
+<div class="feature-grid" id="features">
+<article class="feature-card">
+<div class="feature-icon" aria-hidden="true">◈</div>
+<div><h3>SecondBrain: persistent context</h3><p>Genspark says SecondBrain can bring together context from emails, meetings, chats, documents, apps and Genspark projects. The goal is to give an agent useful background instead of asking you to repeat it each time.</p><span class="feature-tag">Memory layer</span></div>
+</article>
+<article class="feature-card">
+<div class="feature-icon" aria-hidden="true">✧</div>
+<div><h3>Super Agent: task orchestration</h3><p>Super Agent sits above the workspace tools and can draw on the context available to it. It is designed to help carry work across research, planning and execution steps.</p><span class="feature-tag">Intelligence engine</span></div>
+</article>
+<article class="feature-card">
+<div class="feature-icon" aria-hidden="true">▦</div>
+<div><h3>Office, Build and Content Suites</h3><p>Work with AI Slides, Sheets, Docs and GenMail; create with Design, Code and AgentBase; or use Chat, Image, Video and Music tools from the same workspace.</p><span class="feature-tag">Creation tools</span></div>
+</article>
+<article class="feature-card">
+<div class="feature-icon" aria-hidden="true">◎</div>
+<div><h3>GenTeam: people and agents</h3><p>GenTeam is the collaboration layer. Genspark describes shared chats where people and agents work together, with options to deploy agents or build custom ones.</p><span class="feature-tag">Collaboration layer</span></div>
+</article>
+</div>
+</div>
+</section>
 
-    <section class="section">
-      <div class="shell">
-        <div class="section-head">
-          <div class="kicker">Where it may fit</div>
-          <h2>Match the tools to the work you need to do</h2>
-          <p>These examples connect Genspark's published tools to common work scenarios. Actual output and usage depend on the selected agent, model, mode and available credits.</p>
-        </div>
-        <div class="use-grid">
-          <article class="use-card"><div class="use-number">01 / RESEARCH</div><h3>Explore a topic</h3><p>Use Super Agent and research-focused tools to organize questions, source material and findings.</p></article>
-          <article class="use-card"><div class="use-number">02 / PRESENT</div><h3>Build a presentation</h3><p>Use AI Slides to turn an outline or brief into a deck you can review, present and share.</p></article>
-          <article class="use-card"><div class="use-number">03 / OFFICE</div><h3>Move documents forward</h3><p>Work across Docs, Sheets and GenMail for writing, structured information and email workflows.</p></article>
-          <article class="use-card"><div class="use-number">04 / CREATE</div><h3>Make visual content</h3><p>Explore Design, Image, Video and Music tools, while checking credit use for media generation.</p></article>
-        </div>
-      </div>
-    </section>
+<section class="section">
+<div class="shell">
+<div class="section-head">
+<div class="kicker">Where it may fit</div>
+<h2>Match the tools to the work you need to do</h2>
+<p>These examples connect Genspark's published tools to common work scenarios. Actual output and usage depend on the selected agent, model, mode and available credits.</p>
+</div>
+<div class="use-grid">
+<article class="use-card"><div class="use-number">01 / RESEARCH</div><h3>Explore a topic</h3><p>Use Super Agent and research-focused tools to organize questions, source material and findings.</p></article>
+<article class="use-card"><div class="use-number">02 / PRESENT</div><h3>Build a presentation</h3><p>Use AI Slides to turn an outline or brief into a deck you can review, present and share.</p></article>
+<article class="use-card"><div class="use-number">03 / OFFICE</div><h3>Move documents forward</h3><p>Work across Docs, Sheets and GenMail for writing, structured information and email workflows.</p></article>
+<article class="use-card"><div class="use-number">04 / CREATE</div><h3>Make visual content</h3><p>Explore Design, Image, Video and Music tools, while checking credit use for media generation.</p></article>
+</div>
+</div>
+</section>
 
-    <section class="section white">
-      <div class="shell">
-        <div class="video-panel">
-          <div class="video-copy">
-            <div class="kicker">Product walkthrough</div>
-            <h2>See the workspace before choosing a plan</h2>
-            <p>Watch the product overview to get a feel for the interface and workflow. The video is user-initiated and does not autoplay.</p>
-          </div>
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/Ty4ybR233l4?autoplay=0&amp;rel=0&amp;modestbranding=1" title="Genspark product demonstration" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="section white">
+<div class="shell">
+<div class="video-panel">
+<div class="video-copy">
+<div class="kicker">Product walkthrough</div>
+<h2>See the workspace before choosing a plan</h2>
+<p>Watch the product overview to get a feel for the interface and workflow. The video is user-initiated and does not autoplay.</p>
+</div>
+<div class="video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/Ty4ybR233l4?autoplay=0&amp;rel=0&amp;modestbranding=1" title="Genspark product demonstration" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+</div>
+</div>
+</section>
 
-    <section class="section" id="plans">
-      <div class="shell">
-        <div class="section-head">
-          <div class="kicker">Genspark pricing overview</div>
-          <h2>Start with the level of usage you actually need</h2>
-          <p>Official individual membership prices shown in Genspark's Help Center when this page was prepared. Annual prices are monthly equivalents billed for a year upfront.</p>
-        </div>
-        <div class="plans">
-          <article class="plan-card">
-            <div class="plan-name">Free</div>
-            <div class="plan-price">$0</div>
-            <div class="plan-term">No subscription fee</div>
-            <div class="plan-credits">100 daily credits*</div>
-            <ul>
-              <li>1 GB AI Drive storage</li>
-              <li>Limited access to agents and models</li>
-              <li>Try core workflows before upgrading</li>
-            </ul>
-            <a class="button secondary" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark</a>
-          </article>
-          <article class="plan-card featured">
-            <div class="plan-name">Plus</div>
-            <div class="plan-price">$24.99<span style="font-size:13px;font-weight:650;letter-spacing:0"> / month</span></div>
-            <div class="plan-term">Or $19.99/month billed annually ($239.99/year)</div>
-            <div class="plan-credits">From 10,000 monthly credits</div>
-            <ul>
-              <li>50 GB AI Drive storage</li>
-              <li>Weekly Free Quota for covered Standard-mode tasks</li>
-              <li>Commercial use of AI-generated content</li>
-              <li>Access to the agents in the + New menu</li>
-            </ul>
-            <a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">View Plus and other plans <span class="arrow" aria-hidden="true">→</span></a>
-          </article>
-          <article class="plan-card">
-            <div class="plan-name">Pro</div>
-            <div class="plan-price">$249.99<span style="font-size:13px;font-weight:650;letter-spacing:0"> / month</span></div>
-            <div class="plan-term">Or $199.99/month billed annually ($2,399.99/year)</div>
-            <div class="plan-credits">From 125,000 monthly credits</div>
-            <ul>
-              <li>1 TB AI Drive storage</li>
-              <li>10× the Plus Free Quota allowance</li>
-              <li>Higher AI Chat usage limit</li>
-              <li>Everything included in Plus</li>
-            </ul>
-            <a class="button secondary" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Pro details</a>
-          </article>
-        </div>
-        <p class="plan-footnote">Team and Enterprise plans are also available for organizations. Team is priced per seat; Enterprise pricing is custom. Check Genspark's current plan page for the latest terms and any available credit tiers.</p>
-        <div class="limits">
-          <div class="limit-box"><h3>Credits are not the same as unlimited use</h3><p>Free Quota applies only to covered tasks in Standard mode. Video and audio generation, some media options, flagship models and other higher-cost tasks can use credits. Check the usage indicator before running a task.</p></div>
-          <div class="limit-box"><h3>Check export and download access</h3><p>Genspark's Help Center says Free accounts have limits on exporting or downloading files. For example, creating and sharing an AI Slides deck is different from exporting it in a file format.</p></div>
-        </div>
-        <p class="plan-footnote">*The Free plan's daily credit refill is subject to a lifetime free-credit allowance. Plan details and prices can change; verify current terms before subscribing. Prices above were checked on December 20, 2026.</p>
-      </div>
-    </section>
+<section class="section" id="plans">
+<div class="shell">
+<div class="section-head">
+<div class="kicker">Genspark pricing overview</div>
+<h2>Start with the level of usage you actually need</h2>
+<p>Official individual membership prices shown in Genspark's Help Center when this page was prepared. Annual prices are monthly equivalents billed for a year upfront.</p>
+</div>
+<div class="plans">
+<article class="plan-card">
+<div class="plan-name">Free</div>
+<div class="plan-price">$0</div>
+<div class="plan-term">No subscription fee</div>
+<div class="plan-credits">100 daily credits*</div>
+<ul>
+<li>1 GB AI Drive storage</li>
+<li>Limited access to agents and models</li>
+<li>Try core workflows before upgrading</li>
+</ul>
+<a class="button secondary" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark</a>
+</article>
+<article class="plan-card featured">
+<div class="plan-name">Plus</div>
+<div class="plan-price">$24.99<span style="font-size:13px;font-weight:650;letter-spacing:0"> / month</span></div>
+<div class="plan-term">Or $19.99/month billed annually ($239.99/year)</div>
+<div class="plan-credits">From 10,000 monthly credits</div>
+<ul>
+<li>50 GB AI Drive storage</li>
+<li>Weekly Free Quota for covered Standard-mode tasks</li>
+<li>Commercial use of AI-generated content</li>
+<li>Access to the agents in the + New menu</li>
+</ul>
+<a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">View Plus and other plans <span class="arrow" aria-hidden="true">→</span></a>
+</article>
+<article class="plan-card">
+<div class="plan-name">Pro</div>
+<div class="plan-price">$249.99<span style="font-size:13px;font-weight:650;letter-spacing:0"> / month</span></div>
+<div class="plan-term">Or $199.99/month billed annually ($2,399.99/year)</div>
+<div class="plan-credits">From 125,000 monthly credits</div>
+<ul>
+<li>1 TB AI Drive storage</li>
+<li>10× the Plus Free Quota allowance</li>
+<li>Higher AI Chat usage limit</li>
+<li>Everything included in Plus</li>
+</ul>
+<a class="button secondary" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Pro details</a>
+</article>
+</div>
+<p class="plan-footnote">Team and Enterprise plans are also available for organizations. Team is priced per seat; Enterprise pricing is custom. Check Genspark's current plan page for the latest terms and any available credit tiers.</p>
+<div class="limits">
+<div class="limit-box"><h3>Credits are not the same as unlimited use</h3><p>Free Quota applies only to covered tasks in Standard mode. Video and audio generation, some media options, flagship models and other higher-cost tasks can use credits. Check the usage indicator before running a task.</p></div>
+<div class="limit-box"><h3>Check export and download access</h3><p>Genspark's Help Center says Free accounts have limits on exporting or downloading files. For example, creating and sharing an AI Slides deck is different from exporting it in a file format.</p></div>
+</div>
+<p class="plan-footnote">*The Free plan's daily credit refill is subject to a lifetime free-credit allowance. Plan details and prices can change; verify current terms before subscribing. Prices above were checked on December 20, 2026.</p>
+</div>
+</section>
 
-    <section class="section white" id="faq">
-      <div class="shell">
-        <div class="section-head">
-          <div class="kicker">Before you get started</div>
-          <h2>Genspark AI: common questions</h2>
-          <p>A few practical points to review when comparing Genspark with a standalone AI chat or productivity app.</p>
-        </div>
-        <div class="faq">
-          <details>
-            <summary>What is Genspark AI Workspace 6.0?</summary>
-            <p>It is Genspark's connected AI workspace. Its published structure includes SecondBrain for persistent context, Super Agent as the intelligence engine, Build, Office and Content Suites for tasks, and GenTeam for collaboration between people and agents.</p>
-          </details>
-          <details>
-            <summary>Can I use Genspark for presentations?</summary>
-            <p>Yes. AI Slides is part of the Office Suite. Genspark's Help Center says Free users can build, present and share a deck link, while exporting in file formats, Creative mode and Make a Copy require a paid plan.</p>
-          </details>
-          <details>
-            <summary>Does Genspark have AI video generation?</summary>
-            <p>AI Video is listed in the Content Suite. Video generation can use credits, and Genspark's Help Center notes that downloading generated video or audio files on the web requires a paid plan, subject to any stated promotional exceptions.</p>
-          </details>
-          <details>
-            <summary>Is there a free Genspark plan?</summary>
-            <p>Yes. The Free plan is listed at $0 and includes 100 daily credits and 1 GB of AI Drive storage, with limited agent and model access. The daily credit refill is subject to a lifetime allowance, and some tools, models, exports and downloads have paid-plan requirements.</p>
-          </details>
-          <details>
-            <summary>Can I cancel a Genspark subscription?</summary>
-            <p>Genspark's Help Center says a subscription can be canceled at any time. For a web subscription, access generally remains active through the paid billing period; App Store and Google Play subscriptions must be managed through the relevant store. Cancellation and refund requests are separate processes.</p>
-          </details>
-          <details>
-            <summary>What should I check before choosing Plus or Pro?</summary>
-            <p>Estimate how often you will use agents, which models and modes you need, whether your work includes video or audio generation, how much storage you need, and whether file export or commercial-use rights matter. Compare the current credit tiers and fair-use terms rather than relying on a headline credit number alone.</p>
-          </details>
-        </div>
-      </div>
-    </section>
+<section class="section white" id="faq">
+<div class="shell">
+<div class="section-head">
+<div class="kicker">Before you get started</div>
+<h2>Genspark AI: common questions</h2>
+<p>A few practical points to review when comparing Genspark with a standalone AI chat or productivity app.</p>
+</div>
+<div class="faq">
+<details>
+<summary>What is Genspark AI Workspace 6.0?</summary>
+<p>It is Genspark's connected AI workspace. Its published structure includes SecondBrain for persistent context, Super Agent as the intelligence engine, Build, Office and Content Suites for tasks, and GenTeam for collaboration between people and agents.</p>
+</details>
+<details>
+<summary>Can I use Genspark for presentations?</summary>
+<p>Yes. AI Slides is part of the Office Suite. Genspark's Help Center says Free users can build, present and share a deck link, while exporting in file formats, Creative mode and Make a Copy require a paid plan.</p>
+</details>
+<details>
+<summary>Does Genspark have AI video generation?</summary>
+<p>AI Video is listed in the Content Suite. Video generation can use credits, and Genspark's Help Center notes that downloading generated video or audio files on the web requires a paid plan, subject to any stated promotional exceptions.</p>
+</details>
+<details>
+<summary>Is there a free Genspark plan?</summary>
+<p>Yes. The Free plan is listed at $0 and includes 100 daily credits and 1 GB of AI Drive storage, with limited agent and model access. The daily credit refill is subject to a lifetime allowance, and some tools, models, exports and downloads have paid-plan requirements.</p>
+</details>
+<details>
+<summary>Can I cancel a Genspark subscription?</summary>
+<p>Genspark's Help Center says a subscription can be canceled at any time. For a web subscription, access generally remains active through the paid billing period; App Store and Google Play subscriptions must be managed through the relevant store. Cancellation and refund requests are separate processes.</p>
+</details>
+<details>
+<summary>What should I check before choosing Plus or Pro?</summary>
+<p>Estimate how often you will use agents, which models and modes you need, whether your work includes video or audio generation, how much storage you need, and whether file export or commercial-use rights matter. Compare the current credit tiers and fair-use terms rather than relying on a headline credit number alone.</p>
+</details>
+</div>
+</div>
+</section>
 
-    <section class="final-cta">
-      <div class="shell final-inner">
-        <div><h2>Explore Genspark and see which workspace plan fits your workflow.</h2><p>Review the current features, credit options and membership terms on the Genspark destination page.</p></div>
-        <a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark AI <span class="arrow" aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-  </main>
+<section class="final-cta">
+<div class="shell final-inner">
+<div><h2>Explore Genspark and see which workspace plan fits your workflow.</h2><p>Review the current features, credit options and membership terms on the Genspark destination page.</p></div>
+<a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark AI <span class="arrow" aria-hidden="true">↗</span></a>
+</div>
+</section>
+</main>
 
-  <footer class="footer">
-    <div class="shell">
-      <div class="footer-top"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✦</span><span>AI Workspace Guide</span></a><span>Independent overview · Not an official Genspark website</span></div>
-      <div class="footer-copy">This page is an independent informational overview and is not operated by, affiliated with, or endorsed by Genspark. Product names and trademarks belong to their respective owners. Features, usage limits, pricing and availability may change. Always review the merchant's current terms before purchasing. We may earn a commission from qualifying actions through affiliate links; this does not affect the price you pay.</div>
-      <div class="footer-links"><a href="https://www.genspark.ai/blog/genspark-ai-workspace-6" rel="noopener noreferrer">Genspark 6.0 announcement</a><a href="https://www.genspark.ai/helpcenter/membership-plans" rel="noopener noreferrer">Official membership plans and help</a></div>
-    </div>
-  </footer>
+<footer class="footer">
+<div class="shell">
+<div class="footer-top"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✦</span><span>AI Workspace Guide</span></a><span>Independent overview · Not an official Genspark website</span></div>
+<div class="footer-copy">This page is an independent informational overview and is not operated by, affiliated with, or endorsed by Genspark. Product names and trademarks belong to their respective owners. Features, usage limits, pricing and availability may change. Always review the merchant's current terms before purchasing. We may earn a commission from qualifying actions through affiliate links; this does not affect the price you pay.</div>
+<div class="footer-links"><a href="https://www.genspark.ai/blog/genspark-ai-workspace-6" rel="noopener noreferrer">Genspark 6.0 announcement</a><a href="https://www.genspark.ai/helpcenter/membership-plans" rel="noopener noreferrer">Official membership plans and help</a></div>
+</div>
+</footer>
 
-  <div class="mobile-sticky" aria-label="Explore Genspark">
-    <span>See Genspark features and current plans</span>
-    <a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark <span class="arrow" aria-hidden="true">→</span></a>
-  </div>
+<div class="mobile-sticky" aria-label="Explore Genspark">
+<span>See Genspark features and current plans</span>
+<a class="button" href="https://track.vcommission.com/click?campaign_id=14698&amp;pub_id=133857" rel="sponsored nofollow">Explore Genspark <span class="arrow" aria-hidden="true">→</span></a>
+</div>
